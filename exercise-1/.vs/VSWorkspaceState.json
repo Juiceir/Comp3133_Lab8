@@ -1,0 +1,11 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\my-app",
+    "\\my-app\\src",
+    "\\my-app\\src\\app",
+    "\\my-app\\src\\app\\heroes"
+  ],
+  "SelectedNode": "\\my-app\\src\\app\\heroes\\heroes.component.css",
+  "PreviewInSolutionExplorer": false
+}
